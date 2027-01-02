@@ -94,7 +94,7 @@
     <string name="forum_category_site_feedback">সাইট ফিডব্যাক</string>
     <string name="forum_category_bug_reports">বাগ রিপোর্ট</string>
     <string name="forum_category_announcements">ঘোষণা</string>
-    <string name="forum_category_recommendations">সুপারিশসমূহ</string>
+    <string name="forum_category_recommendations">রেকমেন্ডেশনস</string>
     <string name="forum_category_forum_games">ফোরাম গেমস</string>
     <string name="forum_category_anilist_apps">অ্যানিলিস্ট অ্যাপস</string>
     <string name="forum_category_events">ইভেন্ট</string>
@@ -197,7 +197,7 @@
     <string name="status_rereading">পুনরায় পড়ছি</string>
     <string name="list_indicator_custom">নিজস্ব তালিকা</string>
     <string name="discover_section_trending">এখন ট্রেন্ডিং</string>
-    <string name="discover_section_airing_today">আজ সম্প্রচার হচ্ছে</string>
+    <string name="discover_section_airing_today">আজ প্রচার হবে</string>
     <string name="discover_section_releasing_now">বর্তমানে প্রকাশিত হচ্ছে</string>
     <string name="discover_section_popular">সর্বকালের জনপ্রিয়</string>
     <string name="discover_section_not_yet_released">এখনো রিলিজ হয়নি</string>
@@ -248,7 +248,7 @@
     <string name="sort_title_az">শিরোনাম</string>
     <string name="sort_progress">অগ্রগতি</string>
     <string name="sort_title">শিরোনাম</string>
-    <string name="sort_airing_soon">এয়ারিং সুন</string>
+    <string name="sort_airing_soon">শীঘ্রই আসছে</string>
     <string name="sort_score">স্কোর</string>
     <string name="sort_last_updated">আপডেটেড</string>
     <string name="sort_last_added">অ্যাডেড</string>
@@ -262,7 +262,7 @@
     <string name="sort_oldest">সবচেয়ে পুরনো</string>
     <string name="ascending">ঊর্ধ্বক্রম</string>
     <string name="descending">নিম্নক্রম</string>
-    <string name="airing_episode_in">%2$s-এর মধ্যে পর্ব %1$d</string>
+    <string name="airing_episode_in">পর্ব %1$d আসছে %2$s পর</string>
     <string name="progress_format">%1$d / %2$s</string>
     <string name="progress_unknown">\?</string>
     <string name="empty_watching">আপনি এই মুহূর্তে কিছুই দেখছেন না।</string>
@@ -272,7 +272,7 @@
     <string name="details_filter_role">ভূমিকা</string>
     <string name="details_filter_language">ভয়েস অ্যাক্টরের ভাষা</string>
     <string name="section_related">সম্পর্কিত</string>
-    <string name="section_recommendations">সুপারিশসমূহ</string>
+    <string name="section_recommendations">রেকমেন্ডেশনস</string>
     <string name="section_reviews">পর্যালোচনা</string>
     <string name="no_review_text">কোনো পূর্ণাঙ্গ পর্যালোচনা পাওয়া যায়নি।</string>
     <string name="all_reviews">সব পর্যালোচনা</string>
@@ -286,7 +286,7 @@
     <string name="stat_status">অবস্থা</string>
     <string name="stat_source">উৎস</string>
     <string name="stat_next_episode">পরবর্তী পর্ব</string>
-    <string name="airing_countdown_value">%2$s-এর মধ্যে পর্ব %1$d</string>
+    <string name="airing_countdown_value">পর্ব %1$d আসছে %2$s পর</string>
     <string name="source_original">মৌলিক</string>
     <string name="source_light_novel">লাইট নভেল</string>
     <string name="source_visual_novel">ভিজ্যুয়াল নভেল</string>
@@ -306,4 +306,26 @@
     <string name="synopsis_show_less">কম দেখুন</string>
     <string name="synopsis_read_more">আরও পড়ুন</string>
     <string name="translate">অনুবাদ করুন</string>
+    <string name="no_translation_app_found">কোনো অনুবাদ অ্যাপ পাওয়া যায়নি</string>
+    <string name="action_remove">সরান</string>
+    <string name="profile_remove_follower_confirm">সরান</string>
+    <string name="content_description_cover">প্রচ্ছদ</string>
+    <string name="section_information">তথ্য</string>
+    <string name="stat_score">স্কোর</string>
+    <string name="badge_up_to_date">আপ-টু-ডেট</string>
+    <string name="empty_no_characters">কোনো চরিত্র পাওয়া যায়নি</string>
+    <string name="empty_no_staff">কোনো স্টাফ পাওয়া যায়নি</string>
+    <string name="empty_no_recommendations">এখনো কোনো রেকমেন্ডেশনস নেই</string>
+    <string name="empty_no_related">কোনো সম্পর্কিত মিডিয়া পাওয়া যায়নি</string>
+    <string name="stat_season">মৌসুম</string>
+    <string name="stat_duration">দৈর্ঘ্য</string>
+    <string name="stat_aired">প্রচারিত হয়েছে</string>
+    <string name="stat_studio">স্টুডিও</string>
+    <string name="media_status_upcoming">আসন্ন</string>
+    <string name="media_status_airing">চলমান</string>
+    <string name="media_status_finished">সমাপ্ত</string>
+    <string name="media_status_not_yet_released">এখনো প্রকাশিত হয়নি</string>
+    <string name="media_status_cancelled">বাতিলকৃত</string>
+    <string name="media_status_hiatus">সাময়িক বিরতি</string>
+    <string name="media_status_releasing">প্রকাশিত হচ্ছে</string>
 </resources>
